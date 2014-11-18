@@ -11,3 +11,5 @@
 
 # Tests
 .coverage
+config.bat
+node_modules
